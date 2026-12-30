@@ -1,0 +1,28 @@
+﻿# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# Python cache
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Bundled third-party binaries (install separately; see README.md)
+exiftool_files/
+exiftool.exe
+exiftool.exe.exe
+exiftool(-k).exe
+gs/
+resvg.exe
+README.txt
+
+# Stray empty files
+/App
+/python
+
+# Backups & OS files
+*.bak
+.DS_Store
+Thumbs.db
